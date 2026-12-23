@@ -58,3 +58,15 @@ Week1_ReActLoop/**/temp/
 Week1_ReActLoop/**/cache/
 Week1_ReActLoop/**/logs/
 
+
+# --- Model weights / training artifacts (too large for GitHub) ---
+**/healthcare-assistant-lora*/
+checkpoint-*/
+*.safetensors
+*.pt
+*.bin
+*.gguf
+
+# --- Test / tool caches ---
+.pytest_cache/
+.deepeval/

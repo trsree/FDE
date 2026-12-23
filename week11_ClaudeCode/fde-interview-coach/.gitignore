@@ -1,0 +1,12 @@
+# Your working copy (Part A) and virtual envs: never commit these
+my-coach/
+.venv/
+__pycache__/
+.env
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.deepeval*
+
